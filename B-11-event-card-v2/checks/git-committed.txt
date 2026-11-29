@@ -1,0 +1,17 @@
+Local B-11 application commit:
+34fb977738124336e9e39efb595459b3ec72fe7e
+feat(events): implement event card v2 (B-11)
+Author: DimaF
+
+Commit file list:
+M	src/containers/Widgets/EventCard/EventCard.module.scss
+M	src/containers/Widgets/EventCard/EventCard.tsx
+A	src/containers/Widgets/EventCard/EventCardSkeleton.tsx
+M	src/containers/pages/Events/EventsPage.module.scss
+
+Parent (B-10 dependency):
+6a3f349aaf6cf3745ca09f08907d4c9c099c4e92
+
+Application working tree (expected empty):
+
+Push and PR: not performed

@@ -1,0 +1,388 @@
+diff --git a/src/containers/Widgets/EventCard/EventCard.module.scss b/src/containers/Widgets/EventCard/EventCard.module.scss
+index 04516b1..793d329 100644
+--- a/src/containers/Widgets/EventCard/EventCard.module.scss
++++ b/src/containers/Widgets/EventCard/EventCard.module.scss
+@@ -1,42 +1,121 @@
+-.eventCard {
+-  cursor: pointer;
++.eventCard:global(.MuiCard-root) {
++  width: 100%;
++  min-width: 0;
++  height: 100%;
++  display: flex;
+   transition:
+     transform 0.2s ease-in-out,
+     box-shadow 0.2s ease-in-out;
+-  width: 100%;
+-  height: 100%;
++  &:hover {
++    transform: translateY(-4px);
++    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.12);
++  }
++}
++
++.eventCard .cardActionArea {
+   display: flex;
++  align-items: stretch;
++  min-width: 0;
+   color: inherit;
+   text-decoration: none;
+ 
+   &:focus-visible {
+     outline: 3px solid #6a11cb;
+-    outline-offset: 4px;
++    outline-offset: -3px;
+   }
++}
+ 
+-  &:hover {
+-    transform: translateY(-4px);
+-    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.12);
++.eventCard .cardContent {
++  width: 100%;
++  min-width: 0;
++  min-height: 320px;
++  padding: 16px;
++  display: flex;
++  flex-direction: column;
++  gap: 16px;
++  overflow-wrap: anywhere;
++
++  &:last-child {
++    padding-bottom: 16px;
+   }
+ }
+ 
+-.cardContent {
+-  width: 100%;
++.header,
++.metadata {
+   display: flex;
+   flex-direction: column;
+-  justify-content: space-between;
+-  box-sizing: border-box;
++  gap: 8px;
++}
++
++.cardContent .title,
++.cardContent .location {
++  display: -webkit-box;
++  -webkit-box-orient: vertical;
++  -webkit-line-clamp: 2;
++  overflow: hidden;
++}
++
++.cardContent .title {
++  line-height: 1.4;
++  height: 2.8em;
++}
++
++.header .typeChip {
++  align-self: flex-start;
++  max-width: 100%;
++}
++
++.dateTime {
++  display: grid;
++  grid-template-columns: repeat(2, minmax(0, 1fr));
++  gap: 8px;
++}
++
++.cardContent .location {
++  line-height: 1.5;
++  height: 3em;
++}
++
++.sections {
++  display: flex;
++  flex-wrap: wrap;
++  align-content: flex-start;
++  gap: 4px;
++  min-height: 52px;
++}
++
++.sections .sectionChip {
++  max-width: calc((100% - 4px) / 2);
++}
++
++.footer {
++  display: flex;
++  align-items: center;
++  gap: 8px;
++  min-height: 24px;
++  margin-top: auto;
++}
++
++.footer .statusChip {
++  min-width: 0;
++}
++
++.footer .details {
++  flex-shrink: 0;
++  margin-left: auto;
++  font-weight: 600;
++}
++
++.skeletonCard {
++  pointer-events: none;
+ }
+ 
+-.infoLine {
+-  position: relative;
++@media (prefers-reduced-motion: reduce) {
++  .eventCard:global(.MuiCard-root) {
++    transition: none;
+ 
+-  &::before {
+-    content: "";
+-    position: absolute;
+-    left: 0;
+-    top: 50%;
+-    transform: translateY(-50%);
+-    font-size: 1em;
++    &:hover {
++      transform: none;
++    }
+   }
+ }
+diff --git a/src/containers/Widgets/EventCard/EventCard.tsx b/src/containers/Widgets/EventCard/EventCard.tsx
+index 602aad3..481b41f 100644
+--- a/src/containers/Widgets/EventCard/EventCard.tsx
++++ b/src/containers/Widgets/EventCard/EventCard.tsx
+@@ -1,5 +1,12 @@
+ import { useId } from "react";
+-import { Card, CardContent, Typography, Chip, Box } from "@mui/material";
++import {
++  Card,
++  CardActionArea,
++  CardContent,
++  Typography,
++  Chip,
++  Box,
++} from "@mui/material";
+ import { generatePath, Link } from "react-router-dom";
+ 
+ import { eventTypeMap } from "@/constants/events.ts";
+@@ -10,61 +17,101 @@ import styles from "./EventCard.module.scss";
+ 
+ type EventCardProps = {
+   event: IEvent;
++  status?: string;
+ };
+ 
+-const EventCard = ({ event }: EventCardProps) => {
++const MAX_VISIBLE_SECTIONS = 3;
++
++const EventCard = ({ event, status }: EventCardProps) => {
+   const titleId = useId();
++  const visibleSections = event.sections.slice(0, MAX_VISIBLE_SECTIONS);
++  const hiddenSections = event.sections.slice(MAX_VISIBLE_SECTIONS);
+ 
+   return (
+-    <Card
+-      component={Link}
+-      to={generatePath(PATHS.EVENT, { eventId: event.id })}
+-      aria-labelledby={titleId}
+-      className={styles.eventCard}
+-    >
+-      <CardContent className={styles.cardContent}>
+-        <Box>
+-          <Box
+-            sx={{
+-              display: "flex",
+-              justifyContent: "space-between",
+-              alignItems: "flex-start",
+-              mb: 1,
+-            }}
+-          >
+-            <Typography id={titleId} variant="h6" component="h3" sx={{ pr: 1 }}>
++    <Card className={styles.eventCard}>
++      <CardActionArea
++        component={Link}
++        to={generatePath(PATHS.EVENT, { eventId: event.id })}
++        aria-labelledby={titleId}
++        className={styles.cardActionArea}
++      >
++        <CardContent className={styles.cardContent}>
++          <Box className={styles.header}>
++            <Typography
++              id={titleId}
++              variant="h6"
++              component="h3"
++              title={event.name}
++              className={styles.title}
++            >
+               {event.name}
+             </Typography>
+             <Chip
+               label={eventTypeMap[event.type]}
+               size="small"
+               variant="outlined"
++              className={styles.typeChip}
+             />
+           </Box>
+-          <Typography
+-            variant="body2"
+-            color="text.secondary"
+-            gutterBottom
+-            className={`${styles.infoLine} ${styles.date}`}
+-          >
+-            {`${event.date}, ${event.time}`}
+-          </Typography>
+-          <Typography
+-            variant="body2"
+-            color="text.secondary"
+-            className={`${styles.infoLine} ${styles.location}`}
+-          >
+-            {`${event.location}`}
+-          </Typography>
+-        </Box>
+-        <Box sx={{ mt: 2 }}>
+-          <Box sx={{ display: "flex", flexWrap: "wrap", gap: 0.5 }}>
+-            {event.sections.map((section) => (
+-              <Chip key={section} label={section} size="small" />
++          <Box className={styles.metadata}>
++            <Box className={styles.dateTime}>
++              <Typography variant="body2" color="text.secondary">
++                Дата: {event.date}
++              </Typography>
++              <Typography variant="body2" color="text.secondary">
++                Время: {event.time}
++              </Typography>
++            </Box>
++            <Typography
++              variant="body2"
++              color="text.secondary"
++              title={event.location}
++              className={styles.location}
++            >
++              Место: {event.location}
++            </Typography>
++          </Box>
++          <Box className={styles.sections}>
++            {visibleSections.map((section) => (
++              <Chip
++                key={section}
++                label={section}
++                title={section}
++                size="small"
++                className={styles.sectionChip}
++              />
+             ))}
++            {hiddenSections.length > 0 && (
++              <Chip
++                label={`+${hiddenSections.length}`}
++                title={hiddenSections.join(", ")}
++                aria-label={`Ещё секций: ${hiddenSections.length}`}
++                size="small"
++                variant="outlined"
++              />
++            )}
++          </Box>
++          <Box className={styles.footer}>
++            {status && (
++              <Chip
++                label={status}
++                title={status}
++                size="small"
++                variant="outlined"
++                className={styles.statusChip}
++              />
++            )}
++            <Typography
++              component="span"
++              variant="body2"
++              color="primary"
++              className={styles.details}
++            >
++              Подробнее
++            </Typography>
+           </Box>
+-        </Box>
+-      </CardContent>
++        </CardContent>
++      </CardActionArea>
+     </Card>
+   );
+ };
+diff --git a/src/containers/Widgets/EventCard/EventCardSkeleton.tsx b/src/containers/Widgets/EventCard/EventCardSkeleton.tsx
+new file mode 100644
+index 0000000..1df9aab
+--- /dev/null
++++ b/src/containers/Widgets/EventCard/EventCardSkeleton.tsx
+@@ -0,0 +1,43 @@
++import { Box, Card, CardContent, Skeleton, Typography } from "@mui/material";
++
++import styles from "./EventCard.module.scss";
++
++const EventCardSkeleton = () => (
++  <Card
++    className={`${styles.eventCard} ${styles.skeletonCard}`}
++    aria-hidden="true"
++  >
++    <CardContent className={styles.cardContent}>
++      <Box className={styles.header}>
++        <Typography component="div" variant="h6" className={styles.title}>
++          <Skeleton width="90%" />
++          <Skeleton width="65%" />
++        </Typography>
++        <Skeleton variant="rounded" width={110} height={24} />
++      </Box>
++      <Box className={styles.metadata}>
++        <Box className={styles.dateTime}>
++          <Typography component="div" variant="body2">
++            <Skeleton />
++          </Typography>
++          <Typography component="div" variant="body2">
++            <Skeleton />
++          </Typography>
++        </Box>
++        <Typography component="div" variant="body2" className={styles.location}>
++          <Skeleton width="95%" />
++          <Skeleton width="70%" />
++        </Typography>
++      </Box>
++      <Box className={styles.sections}>
++        <Skeleton variant="rounded" width="45%" height={24} />
++        <Skeleton variant="rounded" width="40%" height={24} />
++      </Box>
++      <Box className={styles.footer}>
++        <Skeleton variant="text" width={80} className={styles.details} />
++      </Box>
++    </CardContent>
++  </Card>
++);
++
++export default EventCardSkeleton;
+diff --git a/src/containers/pages/Events/EventsPage.module.scss b/src/containers/pages/Events/EventsPage.module.scss
+index 48ee1d7..08cc61e 100644
+--- a/src/containers/pages/Events/EventsPage.module.scss
++++ b/src/containers/pages/Events/EventsPage.module.scss
+@@ -1,10 +1,24 @@
+ .pageContainer {
+-  height: 100%;
+-  margin: 0 200px;
+-  padding: 30px 50px;
++  min-height: 100%;
++  width: 100%;
++  max-width: 1280px;
++  margin: 0 auto;
++  padding: 24px 16px;
+   gap: 20px;
+   align-self: center;
+   display: flex;
+   flex-direction: column;
+   background-color: white;
+ }
++
++@media (min-width: 600px) {
++  .pageContainer {
++    padding: 30px 24px;
++  }
++}
++
++@media (min-width: 900px) {
++  .pageContainer {
++    padding: 30px 40px;
++  }
++}

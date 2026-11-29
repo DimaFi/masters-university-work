@@ -1,0 +1,121 @@
+.eventCard:global(.MuiCard-root) {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  transition:
+    transform 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.12);
+  }
+}
+
+.eventCard .cardActionArea {
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+
+  &:focus-visible {
+    outline: 3px solid #6a11cb;
+    outline-offset: -3px;
+  }
+}
+
+.eventCard .cardContent {
+  width: 100%;
+  min-width: 0;
+  min-height: 320px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-wrap: anywhere;
+
+  &:last-child {
+    padding-bottom: 16px;
+  }
+}
+
+.header,
+.metadata {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cardContent .title,
+.cardContent .location {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.cardContent .title {
+  line-height: 1.4;
+  height: 2.8em;
+}
+
+.header .typeChip {
+  align-self: flex-start;
+  max-width: 100%;
+}
+
+.dateTime {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.cardContent .location {
+  line-height: 1.5;
+  height: 3em;
+}
+
+.sections {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 4px;
+  min-height: 52px;
+}
+
+.sections .sectionChip {
+  max-width: calc((100% - 4px) / 2);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+  margin-top: auto;
+}
+
+.footer .statusChip {
+  min-width: 0;
+}
+
+.footer .details {
+  flex-shrink: 0;
+  margin-left: auto;
+  font-weight: 600;
+}
+
+.skeletonCard {
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eventCard:global(.MuiCard-root) {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}

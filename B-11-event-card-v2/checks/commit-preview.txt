@@ -1,0 +1,22 @@
+Prepared only; no commits, push or PR created.
+
+Application commit message:
+feat(events): implement event card v2
+
+Application staged files:
+M	src/containers/Widgets/EventCard/EventCard.module.scss
+M	src/containers/Widgets/EventCard/EventCard.tsx
+A	src/containers/Widgets/EventCard/EventCardSkeleton.tsx
+M	src/containers/pages/Events/EventsPage.module.scss
+
+Application staged summary:
+ .../Widgets/EventCard/EventCard.module.scss        | 121 +++++++++++++++----
+ src/containers/Widgets/EventCard/EventCard.tsx     | 129 ++++++++++++++-------
+ .../Widgets/EventCard/EventCardSkeleton.tsx        |  43 +++++++
+ src/containers/pages/Events/EventsPage.module.scss |  20 +++-
+ 4 files changed, 248 insertions(+), 65 deletions(-)
+
+Application unstaged files:
+
+Personal repository commit message:
+docs(b-11): add implementation notes and checks

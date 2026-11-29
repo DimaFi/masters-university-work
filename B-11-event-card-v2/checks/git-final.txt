@@ -1,0 +1,19 @@
+Branch:
+feature/B-11-event-card-v2
+HEAD (B-10 dependency, not a B-11 commit):
+6a3f349aaf6cf3745ca09f08907d4c9c099c4e92
+Working tree:
+ M src/containers/Widgets/EventCard/EventCard.module.scss
+ M src/containers/Widgets/EventCard/EventCard.tsx
+ M src/containers/pages/Events/EventsPage.module.scss
+?? src/containers/Widgets/EventCard/EventCardSkeleton.tsx
+Staged diff:
+Tracked diff against B-10:
+ .../Widgets/EventCard/EventCard.module.scss        | 121 +++++++++++++++----
+ src/containers/Widgets/EventCard/EventCard.tsx     | 129 ++++++++++++++-------
+ src/containers/pages/Events/EventsPage.module.scss |  20 +++-
+ 3 files changed, 205 insertions(+), 65 deletions(-)
+Untracked implementation file:
+src/containers/Widgets/EventCard/EventCardSkeleton.tsx
+Patch verification:
+PASS

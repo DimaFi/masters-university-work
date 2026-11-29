@@ -1,0 +1,1 @@
+docs(b-11): add implementation notes and checks

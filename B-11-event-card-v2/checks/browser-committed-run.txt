@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "fixtureWidths": [
+    320,
+    360,
+    375,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "application": [
+    {
+      "width": 320,
+      "scrollWidth": 365
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920
+    }
+  ],
+  "navigation": {
+    "tabAndEnter": true,
+    "controlClickNewTab": true,
+    "detailsClick": true,
+    "focused": {
+      "tag": "A",
+      "href": "/event/conf-2023",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "focusVisible": true
+    },
+    "realEventPage": true
+  },
+  "errors": []
+}

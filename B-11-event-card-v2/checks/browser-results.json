@@ -1,0 +1,3800 @@
+{
+  "fixtures": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "cards": [
+        {
+          "scenario": "normal",
+          "x": 16,
+          "y": 158.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 478.875,
+          "card": {
+            "x": 16,
+            "y": 158.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 478.875
+          },
+          "link": {
+            "x": 16,
+            "y": 158.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 478.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 342.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 394.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 174.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 220.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "long",
+          "x": 16,
+          "y": 502.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 822.875,
+          "card": {
+            "x": 16,
+            "y": 502.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 822.875
+          },
+          "link": {
+            "x": 16,
+            "y": 502.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 822.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 686.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 738.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 518.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 564.375,
+            "lineHeight": 22.75,
+            "fullHeight": 455
+          }
+        },
+        {
+          "scenario": "many",
+          "x": 16,
+          "y": 846.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 1166.875,
+          "card": {
+            "x": 16,
+            "y": 846.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 1166.875
+          },
+          "link": {
+            "x": 16,
+            "y": 846.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 1166.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 1030.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 1082.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 862.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 908.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "empty",
+          "x": 16,
+          "y": 1190.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 1510.875,
+          "card": {
+            "x": 16,
+            "y": 1190.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 1510.875
+          },
+          "link": {
+            "x": 16,
+            "y": 1190.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 1510.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 1374.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 1426.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 1206.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 1252.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "closed",
+          "x": 16,
+          "y": 1534.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 1854.875,
+          "card": {
+            "x": 16,
+            "y": 1534.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 1854.875
+          },
+          "link": {
+            "x": 16,
+            "y": 1534.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 1854.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 1718.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 1770.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 1550.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 1596.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "past",
+          "x": 16,
+          "y": 1878.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 2198.875,
+          "card": {
+            "x": 16,
+            "y": 1878.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 2198.875
+          },
+          "link": {
+            "x": 16,
+            "y": 1878.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 2198.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 2062.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 2114.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 1894.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 1940.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "unbroken",
+          "x": 16,
+          "y": 2222.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 2542.875,
+          "card": {
+            "x": 16,
+            "y": 2222.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 2542.875
+          },
+          "link": {
+            "x": 16,
+            "y": 2222.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 2542.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 2406.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 2458.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 2238.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 2284.375,
+            "lineHeight": 22.75,
+            "fullHeight": 410
+          }
+        },
+        {
+          "scenario": "thousand",
+          "x": 16,
+          "y": 2566.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 2886.875,
+          "card": {
+            "x": 16,
+            "y": 2566.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 2886.875
+          },
+          "link": {
+            "x": 16,
+            "y": 2566.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 2886.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 2750.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 2802.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 2582.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 2628.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "three",
+          "x": 16,
+          "y": 2910.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 3230.875,
+          "card": {
+            "x": 16,
+            "y": 2910.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 3230.875
+          },
+          "link": {
+            "x": 16,
+            "y": 2910.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 3230.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 3094.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 3146.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 2926.875,
+            "width": 256,
+            "height": 45.5,
+            "right": 288,
+            "bottom": 2972.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "skeleton",
+          "x": 16,
+          "y": 3254.875,
+          "width": 288,
+          "height": 320,
+          "right": 304,
+          "bottom": 3574.875,
+          "card": {
+            "x": 16,
+            "y": 3254.875,
+            "width": 288,
+            "height": 320,
+            "right": 304,
+            "bottom": 3574.875
+          },
+          "link": null,
+          "sections": {
+            "x": 32,
+            "y": 3438.765625,
+            "width": 256,
+            "height": 52,
+            "right": 288,
+            "bottom": 3490.765625
+          },
+          "title": null
+        }
+      ],
+      "columns": 1,
+      "skeletonReplacement": {
+        "before": {
+          "x": 16,
+          "y": 3254.875,
+          "width": 288,
+          "height": 320
+        },
+        "after": {
+          "x": 16,
+          "y": 603.875,
+          "width": 288,
+          "height": 320
+        }
+      }
+    },
+    {
+      "width": 360,
+      "scrollWidth": 360,
+      "cards": [
+        {
+          "scenario": "normal",
+          "x": 16,
+          "y": 158.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 478.875,
+          "card": {
+            "x": 16,
+            "y": 158.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 478.875
+          },
+          "link": {
+            "x": 16,
+            "y": 158.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 478.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 342.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 394.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 174.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 220.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "long",
+          "x": 16,
+          "y": 502.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 822.875,
+          "card": {
+            "x": 16,
+            "y": 502.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 822.875
+          },
+          "link": {
+            "x": 16,
+            "y": 502.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 822.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 686.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 738.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 518.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 564.375,
+            "lineHeight": 22.75,
+            "fullHeight": 387
+          }
+        },
+        {
+          "scenario": "many",
+          "x": 16,
+          "y": 846.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 1166.875,
+          "card": {
+            "x": 16,
+            "y": 846.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 1166.875
+          },
+          "link": {
+            "x": 16,
+            "y": 846.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 1166.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 1030.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 1082.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 862.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 908.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "empty",
+          "x": 16,
+          "y": 1190.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 1510.875,
+          "card": {
+            "x": 16,
+            "y": 1190.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 1510.875
+          },
+          "link": {
+            "x": 16,
+            "y": 1190.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 1510.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 1374.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 1426.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 1206.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 1252.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "closed",
+          "x": 16,
+          "y": 1534.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 1854.875,
+          "card": {
+            "x": 16,
+            "y": 1534.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 1854.875
+          },
+          "link": {
+            "x": 16,
+            "y": 1534.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 1854.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 1718.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 1770.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 1550.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 1596.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "past",
+          "x": 16,
+          "y": 1878.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 2198.875,
+          "card": {
+            "x": 16,
+            "y": 1878.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 2198.875
+          },
+          "link": {
+            "x": 16,
+            "y": 1878.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 2198.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 2062.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 2114.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 1894.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 1940.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "unbroken",
+          "x": 16,
+          "y": 2222.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 2542.875,
+          "card": {
+            "x": 16,
+            "y": 2222.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 2542.875
+          },
+          "link": {
+            "x": 16,
+            "y": 2222.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 2542.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 2406.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 2458.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 2238.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 2284.375,
+            "lineHeight": 22.75,
+            "fullHeight": 364
+          }
+        },
+        {
+          "scenario": "thousand",
+          "x": 16,
+          "y": 2566.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 2886.875,
+          "card": {
+            "x": 16,
+            "y": 2566.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 2886.875
+          },
+          "link": {
+            "x": 16,
+            "y": 2566.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 2886.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 2750.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 2802.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 2582.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 2628.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "three",
+          "x": 16,
+          "y": 2910.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 3230.875,
+          "card": {
+            "x": 16,
+            "y": 2910.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 3230.875
+          },
+          "link": {
+            "x": 16,
+            "y": 2910.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 3230.875
+          },
+          "sections": {
+            "x": 32,
+            "y": 3094.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 3146.765625
+          },
+          "title": {
+            "x": 32,
+            "y": 2926.875,
+            "width": 296,
+            "height": 45.5,
+            "right": 328,
+            "bottom": 2972.375,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "skeleton",
+          "x": 16,
+          "y": 3254.875,
+          "width": 328,
+          "height": 320,
+          "right": 344,
+          "bottom": 3574.875,
+          "card": {
+            "x": 16,
+            "y": 3254.875,
+            "width": 328,
+            "height": 320,
+            "right": 344,
+            "bottom": 3574.875
+          },
+          "link": null,
+          "sections": {
+            "x": 32,
+            "y": 3438.765625,
+            "width": 296,
+            "height": 52,
+            "right": 328,
+            "bottom": 3490.765625
+          },
+          "title": null
+        }
+      ],
+      "columns": 1,
+      "skeletonReplacement": {
+        "before": {
+          "x": 16,
+          "y": 3254.875,
+          "width": 328,
+          "height": 320
+        },
+        "after": {
+          "x": 16,
+          "y": 603.875,
+          "width": 328,
+          "height": 320
+        }
+      }
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "scenario": "normal",
+          "x": 16,
+          "y": 124.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 444.765625,
+          "card": {
+            "x": 16,
+            "y": 124.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 444.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 124.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 444.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 308.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 360.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 140.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 186.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "long",
+          "x": 16,
+          "y": 468.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 788.765625,
+          "card": {
+            "x": 16,
+            "y": 468.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 788.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 468.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 788.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 652.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 704.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 484.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 530.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 319
+          }
+        },
+        {
+          "scenario": "many",
+          "x": 16,
+          "y": 812.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 1132.765625,
+          "card": {
+            "x": 16,
+            "y": 812.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 1132.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 812.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 1132.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 996.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 1048.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 828.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 874.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "empty",
+          "x": 16,
+          "y": 1156.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 1476.765625,
+          "card": {
+            "x": 16,
+            "y": 1156.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 1476.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 1156.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 1476.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 1340.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 1392.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 1172.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 1218.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "closed",
+          "x": 16,
+          "y": 1500.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 1820.765625,
+          "card": {
+            "x": 16,
+            "y": 1500.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 1820.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 1500.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 1820.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 1684.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 1736.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 1516.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 1562.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "past",
+          "x": 16,
+          "y": 1844.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 2164.765625,
+          "card": {
+            "x": 16,
+            "y": 1844.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 2164.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 1844.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 2164.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 2028.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 2080.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 1860.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 1906.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "unbroken",
+          "x": 16,
+          "y": 2188.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 2508.765625,
+          "card": {
+            "x": 16,
+            "y": 2188.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 2508.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 2188.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 2508.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 2372.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 2424.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 2204.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 2250.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 341
+          }
+        },
+        {
+          "scenario": "thousand",
+          "x": 16,
+          "y": 2532.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 2852.765625,
+          "card": {
+            "x": 16,
+            "y": 2532.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 2852.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 2532.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 2852.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 2716.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 2768.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 2548.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 2594.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "three",
+          "x": 16,
+          "y": 2876.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 3196.765625,
+          "card": {
+            "x": 16,
+            "y": 2876.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 3196.765625
+          },
+          "link": {
+            "x": 16,
+            "y": 2876.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 3196.765625
+          },
+          "sections": {
+            "x": 32,
+            "y": 3060.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 3112.65625
+          },
+          "title": {
+            "x": 32,
+            "y": 2892.765625,
+            "width": 311,
+            "height": 45.5,
+            "right": 343,
+            "bottom": 2938.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "skeleton",
+          "x": 16,
+          "y": 3220.765625,
+          "width": 343,
+          "height": 320,
+          "right": 359,
+          "bottom": 3540.765625,
+          "card": {
+            "x": 16,
+            "y": 3220.765625,
+            "width": 343,
+            "height": 320,
+            "right": 359,
+            "bottom": 3540.765625
+          },
+          "link": null,
+          "sections": {
+            "x": 32,
+            "y": 3404.65625,
+            "width": 311,
+            "height": 52,
+            "right": 343,
+            "bottom": 3456.65625
+          },
+          "title": null
+        }
+      ],
+      "columns": 1,
+      "skeletonReplacement": {
+        "before": {
+          "x": 16,
+          "y": 3220.765625,
+          "width": 343,
+          "height": 320
+        },
+        "after": {
+          "x": 16,
+          "y": 603.765625,
+          "width": 343,
+          "height": 320
+        }
+      }
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "cards": [
+        {
+          "scenario": "normal",
+          "x": 24,
+          "y": 130.765625,
+          "width": 348,
+          "height": 320,
+          "right": 372,
+          "bottom": 450.765625,
+          "card": {
+            "x": 24,
+            "y": 130.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 24,
+            "y": 130.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 40,
+            "y": 314.65625,
+            "width": 316,
+            "height": 52,
+            "right": 356,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 40,
+            "y": 146.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 356,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "long",
+          "x": 396,
+          "y": 130.765625,
+          "width": 348,
+          "height": 320,
+          "right": 744,
+          "bottom": 450.765625,
+          "card": {
+            "x": 396,
+            "y": 130.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 396,
+            "y": 130.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 412,
+            "y": 314.65625,
+            "width": 316,
+            "height": 52,
+            "right": 728,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 412,
+            "y": 146.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 728,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 319
+          }
+        },
+        {
+          "scenario": "many",
+          "x": 24,
+          "y": 474.765625,
+          "width": 348,
+          "height": 320,
+          "right": 372,
+          "bottom": 794.765625,
+          "card": {
+            "x": 24,
+            "y": 474.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 24,
+            "y": 474.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 40,
+            "y": 658.65625,
+            "width": 316,
+            "height": 52,
+            "right": 356,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 40,
+            "y": 490.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 356,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "empty",
+          "x": 396,
+          "y": 474.765625,
+          "width": 348,
+          "height": 320,
+          "right": 744,
+          "bottom": 794.765625,
+          "card": {
+            "x": 396,
+            "y": 474.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 396,
+            "y": 474.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 412,
+            "y": 658.65625,
+            "width": 316,
+            "height": 52,
+            "right": 728,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 412,
+            "y": 490.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 728,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "closed",
+          "x": 24,
+          "y": 818.765625,
+          "width": 348,
+          "height": 320,
+          "right": 372,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 24,
+            "y": 818.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 24,
+            "y": 818.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 40,
+            "y": 1002.65625,
+            "width": 316,
+            "height": 52,
+            "right": 356,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 40,
+            "y": 834.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 356,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "past",
+          "x": 396,
+          "y": 818.765625,
+          "width": 348,
+          "height": 320,
+          "right": 744,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 396,
+            "y": 818.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 396,
+            "y": 818.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 412,
+            "y": 1002.65625,
+            "width": 316,
+            "height": 52,
+            "right": 728,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 412,
+            "y": 834.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 728,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "unbroken",
+          "x": 24,
+          "y": 1162.765625,
+          "width": 348,
+          "height": 320,
+          "right": 372,
+          "bottom": 1482.765625,
+          "card": {
+            "x": 24,
+            "y": 1162.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 1482.765625
+          },
+          "link": {
+            "x": 24,
+            "y": 1162.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 1482.765625
+          },
+          "sections": {
+            "x": 40,
+            "y": 1346.65625,
+            "width": 316,
+            "height": 52,
+            "right": 356,
+            "bottom": 1398.65625
+          },
+          "title": {
+            "x": 40,
+            "y": 1178.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 356,
+            "bottom": 1224.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 341
+          }
+        },
+        {
+          "scenario": "thousand",
+          "x": 396,
+          "y": 1162.765625,
+          "width": 348,
+          "height": 320,
+          "right": 744,
+          "bottom": 1482.765625,
+          "card": {
+            "x": 396,
+            "y": 1162.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 1482.765625
+          },
+          "link": {
+            "x": 396,
+            "y": 1162.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 1482.765625
+          },
+          "sections": {
+            "x": 412,
+            "y": 1346.65625,
+            "width": 316,
+            "height": 52,
+            "right": 728,
+            "bottom": 1398.65625
+          },
+          "title": {
+            "x": 412,
+            "y": 1178.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 728,
+            "bottom": 1224.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "three",
+          "x": 24,
+          "y": 1506.765625,
+          "width": 348,
+          "height": 320,
+          "right": 372,
+          "bottom": 1826.765625,
+          "card": {
+            "x": 24,
+            "y": 1506.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 1826.765625
+          },
+          "link": {
+            "x": 24,
+            "y": 1506.765625,
+            "width": 348,
+            "height": 320,
+            "right": 372,
+            "bottom": 1826.765625
+          },
+          "sections": {
+            "x": 40,
+            "y": 1690.65625,
+            "width": 316,
+            "height": 52,
+            "right": 356,
+            "bottom": 1742.65625
+          },
+          "title": {
+            "x": 40,
+            "y": 1522.765625,
+            "width": 316,
+            "height": 45.5,
+            "right": 356,
+            "bottom": 1568.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "skeleton",
+          "x": 396,
+          "y": 1506.765625,
+          "width": 348,
+          "height": 320,
+          "right": 744,
+          "bottom": 1826.765625,
+          "card": {
+            "x": 396,
+            "y": 1506.765625,
+            "width": 348,
+            "height": 320,
+            "right": 744,
+            "bottom": 1826.765625
+          },
+          "link": null,
+          "sections": {
+            "x": 412,
+            "y": 1690.65625,
+            "width": 316,
+            "height": 52,
+            "right": 728,
+            "bottom": 1742.65625
+          },
+          "title": null
+        }
+      ],
+      "columns": 2,
+      "skeletonReplacement": {
+        "before": {
+          "x": 396,
+          "y": 1506.765625,
+          "width": 348,
+          "height": 320
+        },
+        "after": {
+          "x": 396,
+          "y": 597.765625,
+          "width": 348,
+          "height": 320
+        }
+      }
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "cards": [
+        {
+          "scenario": "normal",
+          "x": 40,
+          "y": 130.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 338.65625,
+          "bottom": 450.765625,
+          "card": {
+            "x": 40,
+            "y": 130.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 338.65625,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 40,
+            "y": 130.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 338.65625,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 56,
+            "y": 314.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 322.65625,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 56,
+            "y": 146.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 322.65625,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "long",
+          "x": 362.65625,
+          "y": 130.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 661.3125,
+          "bottom": 450.765625,
+          "card": {
+            "x": 362.65625,
+            "y": 130.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 661.3125,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 362.65625,
+            "y": 130.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 661.3125,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 378.65625,
+            "y": 314.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 645.3125,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 378.65625,
+            "y": 146.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 645.3125,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 455
+          }
+        },
+        {
+          "scenario": "many",
+          "x": 685.3125,
+          "y": 130.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 983.96875,
+          "bottom": 450.765625,
+          "card": {
+            "x": 685.3125,
+            "y": 130.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 983.96875,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 685.3125,
+            "y": 130.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 983.96875,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 701.3125,
+            "y": 314.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 967.96875,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 701.3125,
+            "y": 146.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 967.96875,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "empty",
+          "x": 40,
+          "y": 474.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 338.65625,
+          "bottom": 794.765625,
+          "card": {
+            "x": 40,
+            "y": 474.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 338.65625,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 40,
+            "y": 474.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 338.65625,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 56,
+            "y": 658.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 322.65625,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 56,
+            "y": 490.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 322.65625,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "closed",
+          "x": 362.65625,
+          "y": 474.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 661.3125,
+          "bottom": 794.765625,
+          "card": {
+            "x": 362.65625,
+            "y": 474.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 661.3125,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 362.65625,
+            "y": 474.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 661.3125,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 378.65625,
+            "y": 658.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 645.3125,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 378.65625,
+            "y": 490.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 645.3125,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "past",
+          "x": 685.3125,
+          "y": 474.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 983.96875,
+          "bottom": 794.765625,
+          "card": {
+            "x": 685.3125,
+            "y": 474.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 983.96875,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 685.3125,
+            "y": 474.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 983.96875,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 701.3125,
+            "y": 658.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 967.96875,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 701.3125,
+            "y": 490.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 967.96875,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "unbroken",
+          "x": 40,
+          "y": 818.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 338.65625,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 40,
+            "y": 818.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 338.65625,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 40,
+            "y": 818.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 338.65625,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 56,
+            "y": 1002.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 322.65625,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 56,
+            "y": 834.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 322.65625,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 387
+          }
+        },
+        {
+          "scenario": "thousand",
+          "x": 362.65625,
+          "y": 818.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 661.3125,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 362.65625,
+            "y": 818.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 661.3125,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 362.65625,
+            "y": 818.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 661.3125,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 378.65625,
+            "y": 1002.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 645.3125,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 378.65625,
+            "y": 834.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 645.3125,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "three",
+          "x": 685.3125,
+          "y": 818.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 983.96875,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 685.3125,
+            "y": 818.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 983.96875,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 685.3125,
+            "y": 818.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 983.96875,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 701.3125,
+            "y": 1002.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 967.96875,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 701.3125,
+            "y": 834.765625,
+            "width": 266.65625,
+            "height": 45.5,
+            "right": 967.96875,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "skeleton",
+          "x": 40,
+          "y": 1162.765625,
+          "width": 298.65625,
+          "height": 320,
+          "right": 338.65625,
+          "bottom": 1482.765625,
+          "card": {
+            "x": 40,
+            "y": 1162.765625,
+            "width": 298.65625,
+            "height": 320,
+            "right": 338.65625,
+            "bottom": 1482.765625
+          },
+          "link": null,
+          "sections": {
+            "x": 56,
+            "y": 1346.65625,
+            "width": 266.65625,
+            "height": 52,
+            "right": 322.65625,
+            "bottom": 1398.65625
+          },
+          "title": null
+        }
+      ],
+      "columns": 3,
+      "skeletonReplacement": {
+        "before": {
+          "x": 40,
+          "y": 1162.765625,
+          "width": 298.65625,
+          "height": 320
+        },
+        "after": {
+          "x": 40,
+          "y": 597.765625,
+          "width": 298.65625,
+          "height": 320
+        }
+      }
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "cards": [
+        {
+          "scenario": "normal",
+          "x": 40,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 423.984375,
+          "bottom": 450.765625,
+          "card": {
+            "x": 40,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 423.984375,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 40,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 423.984375,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 56,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 407.984375,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 56,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 407.984375,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "long",
+          "x": 447.984375,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 831.96875,
+          "bottom": 450.765625,
+          "card": {
+            "x": 447.984375,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 831.96875,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 447.984375,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 831.96875,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 463.984375,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 815.96875,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 463.984375,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 815.96875,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 273
+          }
+        },
+        {
+          "scenario": "many",
+          "x": 855.96875,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1239.953125,
+          "bottom": 450.765625,
+          "card": {
+            "x": 855.96875,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1239.953125,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 855.96875,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1239.953125,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 871.96875,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1223.953125,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 871.96875,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1223.953125,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "empty",
+          "x": 40,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 423.984375,
+          "bottom": 794.765625,
+          "card": {
+            "x": 40,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 423.984375,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 40,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 423.984375,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 56,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 407.984375,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 56,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 407.984375,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "closed",
+          "x": 447.984375,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 831.96875,
+          "bottom": 794.765625,
+          "card": {
+            "x": 447.984375,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 831.96875,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 447.984375,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 831.96875,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 463.984375,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 815.96875,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 463.984375,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 815.96875,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "past",
+          "x": 855.96875,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1239.953125,
+          "bottom": 794.765625,
+          "card": {
+            "x": 855.96875,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1239.953125,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 855.96875,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1239.953125,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 871.96875,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1223.953125,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 871.96875,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1223.953125,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "unbroken",
+          "x": 40,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 423.984375,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 40,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 423.984375,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 40,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 423.984375,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 56,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 407.984375,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 56,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 407.984375,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 296
+          }
+        },
+        {
+          "scenario": "thousand",
+          "x": 447.984375,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 831.96875,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 447.984375,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 831.96875,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 447.984375,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 831.96875,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 463.984375,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 815.96875,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 463.984375,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 815.96875,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "three",
+          "x": 855.96875,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1239.953125,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 855.96875,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1239.953125,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 855.96875,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1239.953125,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 871.96875,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1223.953125,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 871.96875,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1223.953125,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "skeleton",
+          "x": 40,
+          "y": 1162.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 423.984375,
+          "bottom": 1482.765625,
+          "card": {
+            "x": 40,
+            "y": 1162.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 423.984375,
+            "bottom": 1482.765625
+          },
+          "link": null,
+          "sections": {
+            "x": 56,
+            "y": 1346.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 407.984375,
+            "bottom": 1398.65625
+          },
+          "title": null
+        }
+      ],
+      "columns": 3,
+      "skeletonReplacement": {
+        "before": {
+          "x": 40,
+          "y": 1162.765625,
+          "width": 383.984375,
+          "height": 320
+        },
+        "after": {
+          "x": 40,
+          "y": 597.765625,
+          "width": 383.984375,
+          "height": 320
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "cards": [
+        {
+          "scenario": "normal",
+          "x": 120,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 503.984375,
+          "bottom": 450.765625,
+          "card": {
+            "x": 120,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 503.984375,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 120,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 503.984375,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 136,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 487.984375,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 136,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 487.984375,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "long",
+          "x": 527.984375,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 911.96875,
+          "bottom": 450.765625,
+          "card": {
+            "x": 527.984375,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 911.96875,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 527.984375,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 911.96875,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 543.984375,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 895.96875,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 543.984375,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 895.96875,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 273
+          }
+        },
+        {
+          "scenario": "many",
+          "x": 935.96875,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1319.953125,
+          "bottom": 450.765625,
+          "card": {
+            "x": 935.96875,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1319.953125,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 935.96875,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1319.953125,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 951.96875,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1303.953125,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 951.96875,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1303.953125,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "empty",
+          "x": 120,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 503.984375,
+          "bottom": 794.765625,
+          "card": {
+            "x": 120,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 503.984375,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 120,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 503.984375,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 136,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 487.984375,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 136,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 487.984375,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "closed",
+          "x": 527.984375,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 911.96875,
+          "bottom": 794.765625,
+          "card": {
+            "x": 527.984375,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 911.96875,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 527.984375,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 911.96875,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 543.984375,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 895.96875,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 543.984375,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 895.96875,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "past",
+          "x": 935.96875,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1319.953125,
+          "bottom": 794.765625,
+          "card": {
+            "x": 935.96875,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1319.953125,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 935.96875,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1319.953125,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 951.96875,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1303.953125,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 951.96875,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1303.953125,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "unbroken",
+          "x": 120,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 503.984375,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 120,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 503.984375,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 120,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 503.984375,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 136,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 487.984375,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 136,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 487.984375,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 296
+          }
+        },
+        {
+          "scenario": "thousand",
+          "x": 527.984375,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 911.96875,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 527.984375,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 911.96875,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 527.984375,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 911.96875,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 543.984375,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 895.96875,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 543.984375,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 895.96875,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "three",
+          "x": 935.96875,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1319.953125,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 935.96875,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1319.953125,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 935.96875,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1319.953125,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 951.96875,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1303.953125,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 951.96875,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1303.953125,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "skeleton",
+          "x": 120,
+          "y": 1162.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 503.984375,
+          "bottom": 1482.765625,
+          "card": {
+            "x": 120,
+            "y": 1162.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 503.984375,
+            "bottom": 1482.765625
+          },
+          "link": null,
+          "sections": {
+            "x": 136,
+            "y": 1346.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 487.984375,
+            "bottom": 1398.65625
+          },
+          "title": null
+        }
+      ],
+      "columns": 3,
+      "skeletonReplacement": {
+        "before": {
+          "x": 120,
+          "y": 1162.765625,
+          "width": 383.984375,
+          "height": 320
+        },
+        "after": {
+          "x": 120,
+          "y": 597.765625,
+          "width": 383.984375,
+          "height": 320
+        }
+      }
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "cards": [
+        {
+          "scenario": "normal",
+          "x": 360,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 743.984375,
+          "bottom": 450.765625,
+          "card": {
+            "x": 360,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 743.984375,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 360,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 743.984375,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 376,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 727.984375,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 376,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 727.984375,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "long",
+          "x": 767.984375,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1151.96875,
+          "bottom": 450.765625,
+          "card": {
+            "x": 767.984375,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1151.96875,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 767.984375,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1151.96875,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 783.984375,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1135.96875,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 783.984375,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1135.96875,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 273
+          }
+        },
+        {
+          "scenario": "many",
+          "x": 1175.96875,
+          "y": 130.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1559.953125,
+          "bottom": 450.765625,
+          "card": {
+            "x": 1175.96875,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1559.953125,
+            "bottom": 450.765625
+          },
+          "link": {
+            "x": 1175.96875,
+            "y": 130.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1559.953125,
+            "bottom": 450.765625
+          },
+          "sections": {
+            "x": 1191.96875,
+            "y": 314.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1543.953125,
+            "bottom": 366.65625
+          },
+          "title": {
+            "x": 1191.96875,
+            "y": 146.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1543.953125,
+            "bottom": 192.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "empty",
+          "x": 360,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 743.984375,
+          "bottom": 794.765625,
+          "card": {
+            "x": 360,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 743.984375,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 360,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 743.984375,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 376,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 727.984375,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 376,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 727.984375,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "closed",
+          "x": 767.984375,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1151.96875,
+          "bottom": 794.765625,
+          "card": {
+            "x": 767.984375,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1151.96875,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 767.984375,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1151.96875,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 783.984375,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1135.96875,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 783.984375,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1135.96875,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "past",
+          "x": 1175.96875,
+          "y": 474.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1559.953125,
+          "bottom": 794.765625,
+          "card": {
+            "x": 1175.96875,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1559.953125,
+            "bottom": 794.765625
+          },
+          "link": {
+            "x": 1175.96875,
+            "y": 474.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1559.953125,
+            "bottom": 794.765625
+          },
+          "sections": {
+            "x": 1191.96875,
+            "y": 658.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1543.953125,
+            "bottom": 710.65625
+          },
+          "title": {
+            "x": 1191.96875,
+            "y": 490.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1543.953125,
+            "bottom": 536.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "unbroken",
+          "x": 360,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 743.984375,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 360,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 743.984375,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 360,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 743.984375,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 376,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 727.984375,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 376,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 727.984375,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 296
+          }
+        },
+        {
+          "scenario": "thousand",
+          "x": 767.984375,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1151.96875,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 767.984375,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1151.96875,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 767.984375,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1151.96875,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 783.984375,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1135.96875,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 783.984375,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1135.96875,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "three",
+          "x": 1175.96875,
+          "y": 818.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 1559.953125,
+          "bottom": 1138.765625,
+          "card": {
+            "x": 1175.96875,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1559.953125,
+            "bottom": 1138.765625
+          },
+          "link": {
+            "x": 1175.96875,
+            "y": 818.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 1559.953125,
+            "bottom": 1138.765625
+          },
+          "sections": {
+            "x": 1191.96875,
+            "y": 1002.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 1543.953125,
+            "bottom": 1054.65625
+          },
+          "title": {
+            "x": 1191.96875,
+            "y": 834.765625,
+            "width": 351.984375,
+            "height": 45.5,
+            "right": 1543.953125,
+            "bottom": 880.265625,
+            "lineHeight": 22.75,
+            "fullHeight": 46
+          }
+        },
+        {
+          "scenario": "skeleton",
+          "x": 360,
+          "y": 1162.765625,
+          "width": 383.984375,
+          "height": 320,
+          "right": 743.984375,
+          "bottom": 1482.765625,
+          "card": {
+            "x": 360,
+            "y": 1162.765625,
+            "width": 383.984375,
+            "height": 320,
+            "right": 743.984375,
+            "bottom": 1482.765625
+          },
+          "link": null,
+          "sections": {
+            "x": 376,
+            "y": 1346.65625,
+            "width": 351.984375,
+            "height": 52,
+            "right": 727.984375,
+            "bottom": 1398.65625
+          },
+          "title": null
+        }
+      ],
+      "columns": 3,
+      "skeletonReplacement": {
+        "before": {
+          "x": 360,
+          "y": 1162.765625,
+          "width": 383.984375,
+          "height": 320
+        },
+        "after": {
+          "x": 360,
+          "y": 597.765625,
+          "width": 383.984375,
+          "height": 320
+        }
+      }
+    }
+  ],
+  "application": [
+    {
+      "width": 320,
+      "scrollWidth": 365,
+      "containerScrollWidth": 320,
+      "containerWidth": 320,
+      "cards": [
+        {
+          "x": 16,
+          "y": 152.109375,
+          "right": 304,
+          "width": 288,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 496.109375,
+          "right": 304,
+          "width": 288,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 840.109375,
+          "right": 304,
+          "width": 288,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 1184.109375,
+          "right": 304,
+          "width": 288,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 1528.109375,
+          "right": 304,
+          "width": 288,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 1872.109375,
+          "right": 304,
+          "width": 288,
+          "height": 320
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "containerScrollWidth": 375,
+      "containerWidth": 375,
+      "cards": [
+        {
+          "x": 16,
+          "y": 152.109375,
+          "right": 359,
+          "width": 343,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 496.109375,
+          "right": 359,
+          "width": 343,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 840.109375,
+          "right": 359,
+          "width": 343,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 1184.109375,
+          "right": 359,
+          "width": 343,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 1528.109375,
+          "right": 359,
+          "width": 343,
+          "height": 320
+        },
+        {
+          "x": 16,
+          "y": 1872.109375,
+          "right": 359,
+          "width": 343,
+          "height": 320
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "containerScrollWidth": 768,
+      "containerWidth": 768,
+      "cards": [
+        {
+          "x": 24,
+          "y": 158.109375,
+          "right": 372,
+          "width": 348,
+          "height": 320
+        },
+        {
+          "x": 396,
+          "y": 158.109375,
+          "right": 744,
+          "width": 348,
+          "height": 320
+        },
+        {
+          "x": 24,
+          "y": 502.109375,
+          "right": 372,
+          "width": 348,
+          "height": 320
+        },
+        {
+          "x": 396,
+          "y": 502.109375,
+          "right": 744,
+          "width": 348,
+          "height": 320
+        },
+        {
+          "x": 24,
+          "y": 846.109375,
+          "right": 372,
+          "width": 348,
+          "height": 320
+        },
+        {
+          "x": 396,
+          "y": 846.109375,
+          "right": 744,
+          "width": 348,
+          "height": 320
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "containerScrollWidth": 1024,
+      "containerWidth": 1024,
+      "cards": [
+        {
+          "x": 40,
+          "y": 158.109375,
+          "right": 338.65625,
+          "width": 298.65625,
+          "height": 320
+        },
+        {
+          "x": 362.65625,
+          "y": 158.109375,
+          "right": 661.3125,
+          "width": 298.65625,
+          "height": 320
+        },
+        {
+          "x": 685.3125,
+          "y": 158.109375,
+          "right": 983.96875,
+          "width": 298.65625,
+          "height": 320
+        },
+        {
+          "x": 40,
+          "y": 502.109375,
+          "right": 338.65625,
+          "width": 298.65625,
+          "height": 320
+        },
+        {
+          "x": 362.65625,
+          "y": 502.109375,
+          "right": 661.3125,
+          "width": 298.65625,
+          "height": 320
+        },
+        {
+          "x": 685.3125,
+          "y": 502.109375,
+          "right": 983.96875,
+          "width": 298.65625,
+          "height": 320
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "containerScrollWidth": 1280,
+      "containerWidth": 1280,
+      "cards": [
+        {
+          "x": 120,
+          "y": 158.109375,
+          "right": 503.984375,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 527.984375,
+          "y": 158.109375,
+          "right": 911.96875,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 935.96875,
+          "y": 158.109375,
+          "right": 1319.953125,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 120,
+          "y": 502.109375,
+          "right": 503.984375,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 527.984375,
+          "y": 502.109375,
+          "right": 911.96875,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 935.96875,
+          "y": 502.109375,
+          "right": 1319.953125,
+          "width": 383.984375,
+          "height": 320
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "containerScrollWidth": 1280,
+      "containerWidth": 1280,
+      "cards": [
+        {
+          "x": 360,
+          "y": 158.109375,
+          "right": 743.984375,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 767.984375,
+          "y": 158.109375,
+          "right": 1151.96875,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 1175.96875,
+          "y": 158.109375,
+          "right": 1559.953125,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 360,
+          "y": 502.109375,
+          "right": 743.984375,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 767.984375,
+          "y": 502.109375,
+          "right": 1151.96875,
+          "width": 383.984375,
+          "height": 320
+        },
+        {
+          "x": 1175.96875,
+          "y": 502.109375,
+          "right": 1559.953125,
+          "width": 383.984375,
+          "height": 320
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "navigation": {
+    "tabAndEnter": true,
+    "controlClickNewTab": true,
+    "detailsClick": true,
+    "focused": {
+      "tag": "A",
+      "href": "/event/conf-2023",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "focusVisible": true
+    },
+    "realEventPage": true
+  }
+}

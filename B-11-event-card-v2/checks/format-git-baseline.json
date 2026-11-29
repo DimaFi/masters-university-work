@@ -1,0 +1,6 @@
+{
+  "base": "6a3f349",
+  "checked": 93,
+  "failures": [],
+  "note": "Original Git blobs, without Windows checkout CRLF conversion"
+}

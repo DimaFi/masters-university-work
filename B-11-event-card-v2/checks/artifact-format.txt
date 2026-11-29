@@ -1,0 +1,18 @@
+../README-local.md 62ms (unchanged)
+B-11-event-card-v2/CHANGES.md 32ms (unchanged)
+B-11-event-card-v2/PLAN.md 10ms (unchanged)
+B-11-event-card-v2/PULL_REQUEST.md 7ms (unchanged)
+B-11-event-card-v2/README.md 51ms
+B-11-event-card-v2/REVIEW.md 10ms (unchanged)
+B-11-event-card-v2/TASK.md 47ms
+B-11-event-card-v2/TESTING.md 32ms
+B-11-event-card-v2/checks/browser-baseline.cjs 83ms
+B-11-event-card-v2/checks/browser-checks.cjs 73ms
+B-11-event-card-v2/checks/format-git-baseline.cjs 12ms
+B-11-event-card-v2/checks/prepare-windows-checkout.cjs 6ms
+B-11-event-card-v2/checks/save-implementation.cjs 9ms
+B-11-event-card-v2/checks/browser-baseline.json 6ms
+B-11-event-card-v2/checks/browser-results.json 126ms
+B-11-event-card-v2/checks/format-git-baseline.json 1ms
+B-11-event-card-v2/checks/fixture/index.html 37ms (unchanged)
+B-11-event-card-v2/checks/fixture/preview.jsx 18ms
