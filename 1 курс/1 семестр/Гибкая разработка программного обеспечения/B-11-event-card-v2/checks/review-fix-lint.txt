@@ -1,0 +1,14 @@
+
+> @english-it-lab/frontend@0.0.1 lint
+> eslint .
+
+
+D:\Code\cruc\dem-frontend\src\containers\pages\Events\EventsPage.tsx
+  57:7   warning  'mapSectionToEvent' is assigned a value but never used. Allowed unused vars must match /^_/u  @typescript-eslint/no-unused-vars
+  83:10  warning  'topics' is assigned a value but never used. Allowed unused vars must match /^_/u             @typescript-eslint/no-unused-vars
+
+D:\Code\cruc\dem-frontend\src\containers\pages\Policy\PolicyPage.tsx
+  8:3  warning  'ListItemText' is defined but never used. Allowed unused vars must match /^_/u  @typescript-eslint/no-unused-vars
+
+✖ 3 problems (0 errors, 3 warnings)
+

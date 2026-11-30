@@ -1,0 +1,18 @@
+# Existing local folders are retained outside this archive's tracked materials.
+/1 курс/Андрейченко/
+/1 курс/Деловой англ/
+**/источники/оригиналы/
+/.tools/
+**/.build/
+**/__pycache__/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+.DS_Store
+Thumbs.db

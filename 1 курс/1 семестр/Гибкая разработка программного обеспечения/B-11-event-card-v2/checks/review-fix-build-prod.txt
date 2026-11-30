@@ -1,0 +1,41 @@
+
+> @english-it-lab/frontend@0.0.1 build:prod
+> tsc -b && vite build --mode production
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 1513 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                  0.77 kB │ gzip:   0.42 kB
+dist/assets/EventsPage-CSvV4oY7.css              0.32 kB │ gzip:   0.21 kB
+dist/assets/EventPage-hRDBFmqU.css               0.55 kB │ gzip:   0.32 kB
+dist/assets/index-B5n6feVd.css                   0.69 kB │ gzip:   0.44 kB
+dist/assets/ProfilePage-CJTx7Cx4.css             1.91 kB │ gzip:   0.65 kB
+dist/assets/EventsPage-C1ngPGoz.css              1.96 kB │ gzip:   0.78 kB
+dist/assets/AuthPage-Bd5jlkgZ.css                4.04 kB │ gzip:   1.03 kB
+dist/assets/isMuiElement-Bwe8-THu.js             0.16 kB │ gzip:   0.16 kB
+dist/assets/listItemButtonClasses-CHjVCBAT.js    0.24 kB │ gzip:   0.20 kB
+dist/assets/LastPage-DDzFri1q.js                 0.24 kB │ gzip:   0.19 kB
+dist/assets/List-cpt4T3Lp.js                     1.12 kB │ gzip:   0.60 kB
+dist/assets/PolicyPage-CECddRi3.js               3.09 kB │ gzip:   1.14 kB
+dist/assets/IconButton-GhSwcBxw.js               3.30 kB │ gzip:   1.35 kB
+dist/assets/TermsOfUsage-2ARwU1ox.js             3.87 kB │ gzip:   1.39 kB
+dist/assets/ListItem-BDICyknS.js                 4.29 kB │ gzip:   1.60 kB
+dist/assets/ProfilePage-D-iFCqZY.js              4.43 kB │ gzip:   1.63 kB
+dist/assets/AuthPage-CPGjrgi_.js                 7.93 kB │ gzip:   2.47 kB
+dist/assets/EventsPage-DOgr5MBT.js              14.79 kB │ gzip:   5.04 kB
+dist/assets/EventPage-Cn70nGy8.js               14.85 kB │ gzip:   4.96 kB
+dist/assets/Stack-C8CSIDjB.js                   16.34 kB │ gzip:   5.30 kB
+dist/assets/Modal-FYL5bV6v.js                   17.40 kB │ gzip:   6.39 kB
+dist/assets/EventsPage.module-BxXntCto.js       18.03 kB │ gzip:   5.75 kB
+dist/assets/index.esm-Cr2veatf.js               26.39 kB │ gzip:   9.83 kB
+dist/assets/TextField-ZlVlCWJe.js               68.65 kB │ gzip:  19.97 kB
+dist/assets/index-l1M-y4cs.js                  429.33 kB │ gzip: 141.72 kB
+dist/assets/AdminPanelPage-Dd5Db_FK.js         512.92 kB │ gzip: 152.56 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 9.29s
