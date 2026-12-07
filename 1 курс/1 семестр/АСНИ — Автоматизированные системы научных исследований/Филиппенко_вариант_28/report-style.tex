@@ -1,0 +1,68 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=22mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont{Consolas}
+\usepackage[russian]{babel}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+\definecolor{codekeyword}{HTML}{161684}
+\definecolor{codecomment}{HTML}{246127}
+\definecolor{codestring}{HTML}{8E315B}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.17}
+\graphicspath{{../matlab/results/}}
+\newif\ifPdepeResult
+\newcommand{\num}[1]{\ensuremath{\parseexponent#1ee\relax}}
+\def\parseexponent#1e#2e#3\relax{#1\if\relax\detokenize{#2}\relax\else\times10^{\number\numexpr#2\relax}\fi}
+\newcommand{\reportheading}[3]{%
+  \begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \fontsize{14}{17}\selectfont
+  МИНОБРНАУКИ РОССИИ\\
+  Федеральное государственное бюджетное образовательное учреждение\\
+  высшего образования\\
+  «САРАТОВСКИЙ НАЦИОНАЛЬНЫЙ ИССЛЕДОВАТЕЛЬСКИЙ\\
+  ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ\\
+  ИМЕНИ Н. Г. ЧЕРНЫШЕВСКОГО»\par
+  \vspace{19mm}
+  Кафедра математического обеспечения вычислительных комплексов и информационных систем\par
+  \vspace{22mm}
+  ЛАБОРАТОРНАЯ РАБОТА №\,#1\\
+  Вариант №\,#2\par
+  \medskip
+  {\large Автоматизированные системы научных исследований\\#3\par}
+  \ifdefined\draftnote {\large Черновик\par}\fi
+  \vspace{20mm}
+  {\raggedright
+  Студент 1 курса магистратуры\\
+  Факультет компьютерных наук и информационных технологий\\
+  Филиппенко Дмитрий Александрович\\
+  Номер по списку группы 28\par}
+  \vfill
+  Саратов 2026\par
+  \end{titlepage}
+  \setcounter{page}{2}
+  \ifdefined\draftnote
+    \smallskip{\small\bfseries Черновик. }{\small\draftnote\par}\smallskip
+  \fi
+}
+\newcommand{\sectiontitle}[1]{\par\medskip{\centering\large\bfseries #1\par}\nobreak}
+\newcommand{\reportcode}[1]{%
+  \sectiontitle{Код программы на языке MATLAB}
+  \lstinputlisting[language=Matlab,basicstyle=\ttfamily\fontsize{8.6}{10.3}\selectfont,
+    keywordstyle=\color{codekeyword},commentstyle=\color{codecomment},stringstyle=\color{codestring},
+    columns=fullflexible,keepspaces=true,showstringspaces=false,breaklines=true,
+    upquote=true,tabsize=4]{../matlab/task#1.m}}
+\newcommand{\reportfigure}[3][.94\linewidth]{%
+  \begin{center}
+  \includegraphics[width=#1]{#2}\par
+  {\small #3\par}
+  \end{center}}

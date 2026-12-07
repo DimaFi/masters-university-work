@@ -1,0 +1,39 @@
+\input{../matlab/results/values.tex}
+\reportheading{1}{14}{Собственные значения разреженной матрицы}
+
+\sectiontitle{Задание}
+Требуется найти десять собственных значений комплексной матрицы
+$A\in\mathbb{C}^{N\times N}$, ближайших к $40$, при $N=100\,000$.
+Ненулевые элементы задаются следующими формулами ($i^2=-1$).
+\begin{align*}
+A_{kk}&=10(k+1-\sqrt{k}), && k=1,\ldots,N,\\
+A_{k,k+1}&=1,\qquad A_{k+1,k}=-2i, && k=1,\ldots,N-1,\\
+A_{k,k+2}&=i/4,\qquad A_{k+2,k}=-1/4, && k=1,\ldots,N-2,\\
+A_{N,1}&=2i,\qquad A_{1,N}=-1. &&
+\end{align*}
+
+\reportcode{01}
+
+\newpage
+\sectiontitle{Пояснение к программе}
+Пять диагоналей формируются функцией \texttt{spdiags}. Вместе с двумя угловыми
+элементами в разреженной матрице хранится $5N-4=499\,996$ ненулевых элементов.
+Вызов \texttt{eigs} с числовым сдвигом $\sigma=40$ использует обратное преобразование:
+собственному значению $\lambda$ соответствует $(\lambda-40)^{-1}$.
+Поэтому наибольшие модули преобразованных значений отвечают наименьшим $|\lambda-40|$.
+
+\sectiontitle{Вывод программы}
+В последнем столбце указана норма невязки собственной пары
+$r_j=\|Av_j-\lambda_jv_j\|_2/\|v_j\|_2$.
+\begin{center}
+\small
+\begin{tabular}{r r r r r}
+\hline
+$j$ & $\operatorname{Re}\lambda_j$ & $\operatorname{Im}\lambda_j$ & $|\lambda_j-40|$ & $r_j$ \\
+\hline
+\eigenrows
+\hline
+\end{tabular}
+\end{center}
+Алгоритм сошёлся. Максимальная невязка составила $\max_j r_j=\maxresidual$.
+Скрипт \texttt{task01.m} сохраняет значения и невязки в \texttt{eigenvalues.csv}.
